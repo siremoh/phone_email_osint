@@ -1,0 +1,4 @@
+phonenumbers
+dnspython
+requests
+ddgs
